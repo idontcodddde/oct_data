@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://crazygames.com/",
+    "title": "Crazygames",
+    "type": "blocked"
+  },
+  {
+    "url": "https://itch.io/",
+    "title": "Itch.io",
+    "type": "blocked"
+  },
+  {
+    "url": "https://cocajola.com/wp-content/uploads/2024/09/Math_Slideshow-1.html",
+    "title": "eaglecraft",
+    "type": "unblocked"
+  },
+  {
+    "url": "https://duck.exampridictor.org",
+    "title": "exam predictor",
+    "type": "unblocked"
+  },
+  {
+    "url": "https://demonx.lat",
+    "title": "demon",
+    "type": "blocked"
+  }
+]

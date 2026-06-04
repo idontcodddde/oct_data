@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tabcloak",
+    "title": "Tab Cloak",
+    "description": "Open a URL in a cloaked tab",
+    "category": "privacy",
+    "handler": "tabcloak"
+  },
+  {
+    "id": "pipe",
+    "title": "metal pipe",
+    "description": "use it. it good.",
+    "category": "utility",
+    "handler": "metalpipe"
+  },
+  {
+    "id": "PageMods",
+    "title": "Page modifier",
+    "description": "It's a page modifier.",
+    "category": "utility",
+    "handler": "pagemodifier"
+  },
+  {
+    "id": "mouse-trail",
+    "title": "mouse trail",
+    "description": "adds a mouse trail",
+    "category": "utility",
+    "handler": "mousetrail"
+  },
+  {
+    "id": "mathtools",
+    "title": "Math Tools",
+    "description": "Load advanced math calculator and tools",
+    "category": "utility",
+    "handler": "mathtools"
+  },
+  {
+    "id": "emergencyswitcher",
+    "title": "Emergency Tab Switcher",
+    "description": "Quickly switch to a safe tab with Z or click",
+    "category": "privacy",
+    "handler": "emergencyswitcher"
+  },
+  {
+    "id": "forceselect",
+    "title": "Force Select",
+    "description": "Allow text selection on pages that disable it",
+    "category": "utility",
+    "handler": "forceselect"
+  },
+  {
+    "id": "autoclicker",
+    "title": "Auto Clicker",
+    "description": "Auto click on a selected element",
+    "category": "utility",
+    "handler": "autoclicker"
+  },
+  {
+    "id": "darkmode",
+    "title": "Dark Mode",
+    "description": "Apply dark mode styling to any webpage",
+    "category": "utility",
+    "handler": "darkmode",
+    "stateful": true
+  },
+  {
+    "id": "quickscroll",
+    "title": "Quick Scroll",
+    "description": "Instantly scroll to the bottom of the page",
+    "category": "utility",
+    "handler": "quickscroll"
+  },
+  {
+    "id": "aboutblankinjector",
+    "title": "About:blank Injector",
+    "description": "Inject scripts into a new about:blank page",
+    "category": "protection",
+    "handler": "aboutblankinjector"
+  }
+]

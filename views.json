@@ -1,0 +1,103 @@
+{
+  "views": [
+    {
+      "key": "proxyButton",
+      "label": "Proxy",
+      "icon": "mdi:web",
+      "path": "./views/proxy.js",
+      "viewKey": "proxyView"
+    },
+    {
+      "key": "gamesButton",
+      "label": "Games List",
+      "icon": "mdi:gamepad-variant",
+      "path": "./views/games.js",
+      "viewKey": "gamesView"
+    },
+    {
+      "key": "chatButton",
+      "label": "Ocot Chat",
+      "icon": "mdi:chat",
+      "path": "./views/chat.js",
+      "viewKey": "chatView"
+    },
+    {
+      "key": "scriptsButton",
+      "label": "Scripts",
+      "icon": "mdi:script-text",
+      "path": "./views/scripts.js",
+      "viewKey": "scriptsView"
+    },
+    {
+      "key": "exploitsButton",
+      "label": "Exploits",
+      "icon": "mdi:security",
+      "path": "./views/exploits.js",
+      "viewKey": "exploitsView"
+    },
+    {
+      "key": "bookmarkletsButton",
+      "label": "Bookmarklets",
+      "icon": "mdi:bookmark-multiple",
+      "path": "./views/bookmarklets.js",
+      "viewKey": "bookmarkletsView"
+    },
+    {
+      "key": "notesButton",
+      "label": "Notes",
+      "icon": "mdi:notebook",
+      "path": "./views/notes.js",
+      "viewKey": "notesView"
+    },
+    {
+      "key": "calculatorButton",
+      "label": "Calculator",
+      "icon": "mdi:calculator",
+      "path": "./views/calculator.js",
+      "viewKey": "calculatorView"
+    },
+    {
+      "key": "consoleButton",
+      "label": "Console",
+      "icon": "mdi:console",
+      "path": "./views/console.js",
+      "viewKey": "consoleView"
+    },
+    {
+      "key": "cloakingButton",
+      "label": "Cloaking",
+      "icon": "mdi:incognito",
+      "path": "./views/cloaking.js",
+      "viewKey": "cloakingView"
+    },
+    {
+      "key": "corsProxyButton",
+      "label": "CORS Proxy",
+      "icon": "mdi:sync",
+      "path": "./views/corsProxy.js",
+      "viewKey": "corsProxyView"
+    },
+    {
+      "key": "pocketBrowserButton",
+      "label": "Pocket Browser",
+      "icon": "mdi:magnify",
+      "path": "./views/pocketBrowser.js",
+      "viewKey": "pocketBrowserView"
+    },
+    {
+      "key": "settingsButton",
+      "label": "Settings",
+      "icon": "mdi:cog",
+      "path": "./views/settings.js",
+      "viewKey": "settingsView"
+    },
+    {
+      "key": "devToolsButton",
+      "label": "Developer Tools",
+      "icon": "mdi:tools",
+      "path": "./views/devtools.js",
+      "viewKey": "devToolsView",
+      "devOnly": true
+    }
+  ]
+}

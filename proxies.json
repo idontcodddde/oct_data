@@ -1,0 +1,39 @@
+[
+  {
+    "id": "NoProxys",
+    "name": "Disclaimer Page",
+    "url": "https://asc2563.codeberg.page/ocot-client/Proxy.html",
+    "description": "Disclaimer proxy"
+  },
+  {
+    "id": "ixlProxy",
+    "name": "Ixl proxy",
+    "url": "https://ixl.com.de/math/",
+    "description": "proxy with ixl like url"
+  },
+  {
+    "id": "utopia-link-1",
+    "name": "utopia",
+    "url": "https://core.lab.infosv.ro/",
+    "description": "utopia link"
+  },
+
+  {
+    "id": "work-bartlett",
+    "name": "Work Bartlett",
+    "url": "https://work.benjaminbartlett.net/",
+    "description": "Work proxy service"
+  },
+  {
+    "id": "api-bartlett",
+    "name": "API Bartlett",
+    "url": "https://api.benjaminbartlett.net/",
+    "description": "API proxy service"
+  },
+  {
+    "id": "help-bartlett",
+    "name": "Help Bartlett",
+    "url": "https://help.benjaminbartlett.net/",
+    "description": "Help proxy service"
+  }
+]

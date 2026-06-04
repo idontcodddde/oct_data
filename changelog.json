@@ -1,0 +1,104 @@
+[
+  {
+    "version": "v2.6.9",
+    "releaseDate": "January 10th, 2026",
+    "isLatest": true,
+    "newFeatures": ["Revamped chat app", "Added new page modifier script"],
+    "improvements": [
+      "Added DMs to the chat app.",
+      "Added Chat Rooms to the chat App.",
+      "limited how many ocot client windows you can have open at once to 1."
+    ],
+    "bugFixes": [
+      "Fixed No scrolling bug in bookmarklets tab",
+      "Fixed Messages going off screen in chat app."
+    ]
+  },
+  {
+    "version": "v2.6.8",
+    "releaseDate": "December 4th, 2025",
+    "newFeatures": [
+      "Added changelog number for upd missed",
+      "Added save slots"
+    ],
+    "improvements": ["None"],
+    "bugFixes": ["Ho Ho Ho.", "Merry Christmas."]
+  },
+  {
+    "version": "v2.6.7",
+    "releaseDate": "November 12, 2025",
+    "newFeatures": ["Added white hole executor"],
+    "improvements": ["made toast system better"],
+    "bugFixes": ["plugins now work"]
+  },
+  {
+    "version": "v2.6.6",
+    "releaseDate": "November 12, 2025",
+    "newFeatures": ["Added Private chat."],
+    "improvements": ["you can now chat privately."],
+    "bugFixes": ["None"]
+  },
+  {
+    "version": "v2.6.5",
+    "releaseDate": "November 5, 2025",
+    "newFeatures": ["Added ocot chatroom app."],
+    "improvements": ["None"],
+    "bugFixes": ["None"]
+  },
+  {
+    "version": "v2.6.4",
+    "releaseDate": "October 31, 2025",
+    "newFeatures": ["Added exploits system"],
+    "improvements": [
+      "remove intense quote delay",
+      "Added unblocked google chrome and microsoft edge"
+    ],
+    "bugFixes": ["None"]
+  },
+  {
+    "version": "v2.6.3",
+    "releaseDate": "October 17, 2025",
+    "newFeatures": [
+      "Add quote system",
+      "Move storage manager to developer tools GUI",
+      "Add kick ahh game",
+      "Add choose search engine for pocket browser",
+      "Add (optional) Cloaking re-apply when re-injected"
+    ],
+    "improvements": [
+      "Add pounds to blooket currency setter",
+      "Add more notification uses",
+      "Add content notifications",
+      "When you open proxy in about:blank, it will inject ocot"
+    ],
+    "bugFixes": ["None"]
+  },
+  {
+    "version": "v2.6.2",
+    "releaseDate": "October 12, 2025",
+    "newFeatures": [
+      "Added hellen keller experience script",
+      "Add dev tools script",
+      "Add searching to pocket browser non URL in the url bar"
+    ],
+    "improvements": [
+      "Cursor system for top bar fixed",
+      "main app is resizable"
+    ],
+    "bugFixes": ["None"]
+  },
+  {
+    "version": "v2.6.1",
+    "releaseDate": "October 10, 2025",
+    "newFeatures": ["things"],
+    "improvements": ["Fixed a bug"],
+    "bugFixes": ["Fixed settings tab highlighted when not active"]
+  },
+  {
+    "version": "v2.6.0",
+    "releaseDate": "October 10, 2025",
+    "newFeatures": ["Uses iconify for icons"],
+    "improvements": ["Uses iconify for icons"],
+    "bugFixes": []
+  }
+]
