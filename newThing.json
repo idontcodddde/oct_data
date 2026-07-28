@@ -1,0 +1,5 @@
+{
+    "bugsToFix": ["bug a", "bug b"],
+    "featuresToAdd": ["feature a", "feature b"],
+    "improvmentNeeded": ["improvment a", "improvment b"]
+}
